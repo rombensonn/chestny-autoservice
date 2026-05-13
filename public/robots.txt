@@ -3,4 +3,4 @@ Allow: /
 Disallow: /api/
 Disallow: /storage/
 
-Sitemap: https://[АДРЕС САЙТА]/sitemap.xml
+Sitemap: https://rombensonn.github.io/chestny-autoservice/sitemap.xml

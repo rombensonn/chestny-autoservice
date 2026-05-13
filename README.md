@@ -100,7 +100,6 @@ composer require phpmailer/phpmailer
 - `[ОГРН / ОГРНИП]`
 - `[ЮРИДИЧЕСКИЙ АДРЕС]`
 - `[EMAIL ДЛЯ ОБРАЩЕНИЙ ПО ПДН]`
-- `[АДРЕС САЙТА]`
 
 Основные места:
 
@@ -131,7 +130,8 @@ composer require phpmailer/phpmailer
 - FAQPage-разметка;
 - Service-разметка для диагностики, ремонта ДВС и эвакуатора.
 
-После замены `[АДРЕС САЙТА]` проверьте canonical, sitemap и og:image на финальном домене.
+Canonical, sitemap и og:image сейчас настроены на GitHub Pages:
+`https://rombensonn.github.io/chestny-autoservice/`. Если переносите сайт на основной домен, замените этот URL на финальный.
 
 ## Юридические документы
 
