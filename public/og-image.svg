@@ -1,0 +1,17 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Честный Автосервис — диагностика, ремонт и эвакуатор 24/7">
+  <rect width="1200" height="630" fill="#E7F2EF"/>
+  <path d="M0 510C180 470 302 458 470 492C646 528 800 506 1200 384V630H0V510Z" fill="#A1C2BD"/>
+  <path d="M730 230H946C987 230 1024 256 1038 294L1065 365H672L694 291C705 255 733 230 730 230Z" stroke="#708993" stroke-width="8"/>
+  <path d="M620 365H1088C1114 365 1138 384 1142 410L1150 466H558L575 400C581 379 598 365 620 365Z" stroke="#708993" stroke-width="8"/>
+  <circle cx="704" cy="478" r="48" fill="#19183B" stroke="#A1C2BD" stroke-width="14"/>
+  <circle cx="1002" cy="478" r="48" fill="#19183B" stroke="#A1C2BD" stroke-width="14"/>
+  <rect x="70" y="76" width="92" height="92" rx="16" fill="#19183B"/>
+  <path d="M93 137V105H103V117H129V105H139V137H129V126H103V137H93Z" fill="#E7F2EF"/>
+  <text x="70" y="235" fill="#19183B" font-family="Arial, sans-serif" font-size="64" font-weight="800">Честный Автосервис</text>
+  <text x="70" y="310" fill="#24323A" font-family="Arial, sans-serif" font-size="34">Диагностика, ремонт и эвакуатор 24/7</text>
+  <text x="70" y="372" fill="#708993" font-family="Arial, sans-serif" font-size="30" font-weight="700">Сначала согласование стоимости — потом ремонт</text>
+  <rect x="70" y="430" width="240" height="58" rx="8" fill="#19183B"/>
+  <text x="94" y="468" fill="#E7F2EF" font-family="Arial, sans-serif" font-size="24" font-weight="800">Диагностика от 1 000 ₽</text>
+  <rect x="328" y="430" width="168" height="58" rx="8" fill="#708993"/>
+  <text x="355" y="468" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="800">Рейтинг 4,5</text>
+</svg>

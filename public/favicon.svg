@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Честный Автосервис">
+  <rect width="64" height="64" rx="12" fill="#E7F2EF"/>
+  <rect x="9" y="10" width="46" height="44" rx="8" fill="#19183B"/>
+  <path d="M20 40V25.5H24.4V31H39.6V25.5H44V40H39.6V34.8H24.4V40H20Z" fill="#E7F2EF"/>
+  <path d="M20 21H44" stroke="#A1C2BD" stroke-width="4" stroke-linecap="round"/>
+</svg>
